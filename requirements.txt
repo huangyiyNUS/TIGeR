@@ -1,0 +1,337 @@
+absl-py==2.1.0
+accelerate==0.26.1
+addict==2.4.0
+aiofiles==23.2.1
+aiohappyeyeballs==2.4.4
+aiohttp==3.11.10
+aiosignal==1.3.1
+aivle-gym @ git+https://github.com/edu-ai/aivle-gym.git@a0d7717b19806f2d1bcad1a2c1ec823d98d6dabd
+annotated-types==0.7.0
+ansi2html==1.9.1
+antlr4-python3-runtime==4.9.3
+anyio==4.7.0
+appdirs==1.4.4
+apptools==5.3.0
+asttokens @ file:///home/conda/feedstock_root/build_artifacts/asttokens_1698341106958/work
+astunparse==1.6.3
+async-timeout==5.0.1
+attrs==23.2.0
+audioread==3.0.1
+backcall @ file:///home/conda/feedstock_root/build_artifacts/backcall_1592338393461/work
+beautifulsoup4==4.12.3
+blinker==1.7.0
+blis==1.3.0
+Brotli @ file:///tmp/abs_ecyw11_7ze/croots/recipe/brotli-split_1659616059936/work
+catalogue==2.0.10
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1707022139797/work/certifi
+cffi @ file:///croot/cffi_1700254295673/work
+chainer==7.8.1
+charset-normalizer @ file:///tmp/build/80754af9/charset-normalizer_1630003229654/work
+chumpy==0.70
+click==8.1.7
+clip @ git+https://github.com/openai/CLIP.git@a1d071733d7111c9c014f024669f959182114e33
+cloudpathlib==0.21.0
+cloudpickle==3.0.0
+cn2an==0.5.22
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1666700638685/work
+coloredlogs==15.0.1
+comm==0.2.1
+confection==0.1.5
+ConfigArgParse==1.7
+configobj==5.0.8
+contourpy==1.2.1
+cross==1.0.3
+cryptography @ file:///croot/cryptography_1702070282333/work
+cycler==0.12.1
+cylinder-fitting==1.1.4
+cymem==2.0.11
+dash==2.14.2
+dash-core-components==2.0.0
+dash-html-components==2.0.0
+dash-table==5.0.0
+datasets==2.2.1
+debugpy @ file:///croot/debugpy_1690905042057/work
+decorator==4.4.2
+dgl==2.0.0
+# Editable install with no version control (difficp==1.0)
+-e /mnt/c/Users/huangyiyao/Desktop/HOI/DiffICP-main
+diffusers==0.25.1
+dill==0.3.6
+distro==1.9.0
+docker-pycreds==0.4.0
+einops==0.8.0
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85
+entrypoints @ file:///home/conda/feedstock_root/build_artifacts/entrypoints_1643888246732/work
+envisage==7.0.3
+exceptiongroup==1.2.0
+executing @ file:///home/conda/feedstock_root/build_artifacts/executing_1698579936712/work
+face-alignment==1.4.1
+fastapi==0.115.6
+fastjsonschema==2.19.1
+ffmpeg==1.4
+ffmpy==0.4.0
+filelock==3.13.1
+fire==0.5.0
+Flask==3.0.1
+flatbuffers==24.3.25
+fonttools==4.51.0
+frozenlist==1.5.0
+fsspec==2023.12.2
+ftfy==6.1.3
+fvcore @ file:///home/conda/feedstock_root/build_artifacts/fvcore_1671623667463/work
+gast==0.6.0
+gdown==5.1.0
+gitdb==4.0.11
+GitPython==3.1.43
+google-pasta==0.2.0
+gradio==4.44.1
+gradio_client==1.3.0
+grpcio==1.66.2
+gym==0.26.2
+gym-notices==0.0.8
+h11==0.14.0
+h5py==3.12.1
+hmmlearn @ git+https://github.com/hmmlearn/hmmlearn@97c2fc50085b12b0493f7207680be33b7ccc95c0
+httpcore==1.0.7
+httpx==0.28.1
+huggingface-hub==0.30.1
+humanfriendly==10.0
+humanize==4.9.0
+idna @ file:///croot/idna_1666125576474/work
+imageio==2.33.1
+imageio-ffmpeg==0.5.1
+importlib_metadata==7.1.0
+importlib_resources==6.4.0
+iniconfig==2.0.0
+instaloader==4.14.1
+iopath==0.1.9
+ipykernel @ file:///home/conda/feedstock_root/build_artifacts/ipykernel_1708996548741/work
+ipython @ file:///home/conda/feedstock_root/build_artifacts/ipython_1680185408135/work
+ipywidgets==8.1.1
+itsdangerous==2.1.2
+jax==0.4.26
+jaxlib==0.4.26
+jedi @ file:///home/conda/feedstock_root/build_artifacts/jedi_1696326070614/work
+jieba-fast==0.53
+Jinja2==3.1.3
+jiter==0.9.0
+joblib==1.3.2
+jsonschema==4.21.1
+jsonschema-specifications==2023.12.1
+jupyter-client @ file:///home/conda/feedstock_root/build_artifacts/jupyter_client_1654730843242/work
+jupyter_core==5.7.1
+jupyterlab-widgets==3.0.9
+kagglehub==0.3.11
+keras==3.6.0
+kiwisolver==1.4.5
+ko-pron==1.3
+kornia==0.7.3
+kornia_rs==0.1.5
+langcodes==3.5.0
+LangSegment==0.3.5
+language_data==1.3.0
+laspy==2.5.4
+lazy_loader==0.3
+libclang==18.1.1
+librosa==0.10.2.post1
+libyana @ git+https://github.com/hassony2/libyana@ca729f3fc7acfb0a6b80be969febf78b6d4e52ee
+lightning-utilities==0.11.9
+llvmlite==0.43.0
+loguru==0.7.2
+lora-diffusion @ git+https://github.com/cloneofsimo/lora.git@d84074b3e3496f1cfa8a3f49b8b9972ef463b483
+marisa-trie==1.2.1
+Markdown==3.7
+markdown-it-py==3.0.0
+MarkupSafe==2.1.4
+matplotlib==3.8.4
+matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1660814786464/work
+mayavi==4.8.2
+mdurl==0.1.2
+mediapipe==0.10.11
+mkl-fft @ file:///croot/mkl_fft_1695058164594/work
+mkl-random @ file:///croot/mkl_random_1695059800811/work
+mkl-service==2.4.0
+ml-dtypes==0.4.0
+moviepy==1.0.3
+mpmath==1.3.0
+msgpack==1.1.0
+multidict==6.1.0
+multiprocess==0.70.14
+murmurhash==1.0.12
+MVRegC==0.0.0
+namex==0.0.8
+nbformat==5.9.2
+nest_asyncio @ file:///home/conda/feedstock_root/build_artifacts/nest-asyncio_1705850609492/work
+networkx==3.2.1
+nltk==3.9.1
+noisereduce==3.0.3
+numba==0.60.0
+numpy==2.0.2
+nvidia-cublas-cu12==12.1.3.1
+nvidia-cuda-cupti-cu12==12.1.105
+nvidia-cuda-nvrtc-cu12==12.1.105
+nvidia-cuda-runtime-cu12==12.1.105
+nvidia-cudnn-cu12==9.1.0.70
+nvidia-cufft-cu12==11.0.2.54
+nvidia-curand-cu12==10.3.2.106
+nvidia-cusolver-cu12==11.4.5.107
+nvidia-cusparse-cu12==12.1.0.106
+nvidia-nccl-cu12==2.20.5
+nvidia-nvjitlink-cu12==12.6.68
+nvidia-nvtx-cu12==12.1.105
+omegaconf==2.3.0
+onnxruntime==1.19.2
+open3d==0.18.0
+openai==0.28.0
+OpenCC==1.1.9
+opencc-python-reimplemented==0.1.7
+opencv-contrib-python==4.9.0.80
+opencv-python==4.9.0.80
+opt-einsum==3.3.0
+optree==0.13.0
+orjson==3.10.12
+outcome==1.3.0.post0
+packaging @ file:///home/conda/feedstock_root/build_artifacts/packaging_1710075952259/work
+pandas==2.2.0
+parso @ file:///home/conda/feedstock_root/build_artifacts/parso_1638334955874/work
+pexpect @ file:///home/conda/feedstock_root/build_artifacts/pexpect_1706113125309/work
+pickleshare @ file:///home/conda/feedstock_root/build_artifacts/pickleshare_1602536217715/work
+pillow==10.3.0
+platformdirs==4.1.0
+plotly==5.18.0
+pluggy==1.5.0
+ply==3.11
+plyfile==1.1
+# Editable install with no version control (point-e==0.0.0)
+-e /mnt/c/Users/huangyiyao/Desktop/HOI/source_codes/point-e-main
+pooch==1.8.2
+portalocker @ file:///home/conda/feedstock_root/build_artifacts/portalocker_1695662052038/work
+preshed==3.0.9
+proces==0.1.7
+proglog==0.1.10
+progress==1.6
+prompt-toolkit @ file:///home/conda/feedstock_root/build_artifacts/prompt-toolkit_1702399386289/work
+propcache==0.2.1
+protobuf==3.20.3
+psutil @ file:///opt/conda/conda-bld/psutil_1656431268089/work
+ptyprocess @ file:///home/conda/feedstock_root/build_artifacts/ptyprocess_1609419310487/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl
+pure-eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_1642875951954/work
+py3langid==0.3.0
+pyarrow==19.0.1
+pybind11==2.13.4
+pycocotools==2.0.7
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pydantic==2.9.2
+pydantic_core==2.23.4
+pydub==0.25.1
+pyface==8.0.0
+pygame==2.5.2
+Pygments @ file:///home/conda/feedstock_root/build_artifacts/pygments_1700607939962/work
+pymesh==1.0.2
+PyMetis==2023.1
+pyoints==0.2.0a3
+pyOpenSSL @ file:///croot/pyopenssl_1690223430423/work
+pyparsing==3.1.2
+pypinyin==0.53.0
+pyproj==3.6.1
+pyquaternion==0.9.9
+pyRDDLGym @ git+https://github.com/tasbolat1/pyRDDLGym.git@f37ebf5fd309ea6420fb17bb28a1485d6683876a
+PySocks @ file:///tmp/build/80754af9/pysocks_1605305812635/work
+pytest==8.3.2
+python-dateutil==2.9.0.post0
+python-dotenv==1.0.1
+python-louvain==0.15
+python-multipart==0.0.19
+pytorch-lightning==2.4.0
+pytorch3d==0.7.5
+pytz==2023.3.post1
+PyYAML==6.0.1
+pyzmq==25.0.0
+rdkit==2024.3.6
+referencing==0.32.1
+regex==2023.12.25
+requests==2.32.3
+responses==0.18.0
+retrying==1.3.4
+rich==13.9.2
+rpds-py==0.17.1
+Rtree==1.3.0
+ruff==0.8.2
+safetensors==0.4.1
+scikit-image==0.22.0
+scikit-learn==1.4.0
+scipy==1.12.0
+seaborn==0.13.2
+selenium==4.29.0
+semantic-version==2.10.0
+sentry-sdk==1.45.0
+seqeval==1.2.2
+setproctitle==1.3.3
+shellingham==1.5.4
+six==1.16.0
+smart-open==7.1.0
+smmap==5.0.1
+sniffio==1.3.1
+sortedcontainers==2.4.0
+sounddevice==0.4.6
+soundfile==0.12.1
+soupsieve==2.5
+soxr==0.5.0.post1
+spacy==3.8.5
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+srsly==2.5.1
+stack-data @ file:///home/conda/feedstock_root/build_artifacts/stack_data_1669632077133/work
+starlette==0.41.3
+sympy==1.13.3
+tabulate @ file:///home/conda/feedstock_root/build_artifacts/tabulate_1665138452165/work
+tenacity==8.2.3
+tensorboard==2.17.1
+tensorboard-data-server==0.7.2
+tensorboardX==2.6.2.2
+tensorflow==2.17.0
+tensorflow-io-gcs-filesystem==0.37.1
+termcolor @ file:///home/conda/feedstock_root/build_artifacts/termcolor_1704357939450/work
+textblob==0.19.0
+thinc==8.3.6
+threadpoolctl==3.2.0
+tifffile==2024.1.30
+timm==0.9.16
+tokenizers==0.15.0
+tomli==2.0.1
+tomlkit==0.12.0
+torch==2.4.1
+torchaudio==0.13.0
+torchdata==0.8.0
+torchmetrics==1.6.0
+torchvision==0.14.0
+tornado @ file:///home/conda/feedstock_root/build_artifacts/tornado_1648827245914/work
+tqdm==4.67.1
+traitlets==5.14.1
+traits==6.4.3
+traitsui==8.0.0
+transformers==4.36.2
+trimesh==4.0.10
+trio==0.29.0
+trio-websocket==0.12.2
+triton==3.0.0
+typer==0.15.1
+typing_extensions==4.13.2
+tzdata==2023.4
+urllib3==2.2.3
+uvicorn==0.32.1
+vtk==9.3.1
+wandb==0.16.6
+wasabi==1.1.3
+wcwidth @ file:///home/conda/feedstock_root/build_artifacts/wcwidth_1704731205417/work
+weasel==0.4.1
+websocket-client==1.8.0
+websockets==12.0
+Werkzeug==3.0.1
+widgetsnbextension==4.0.9
+wrapt==1.16.0
+wsproto==1.2.0
+xxhash==3.5.0
+yacs @ file:///home/conda/feedstock_root/build_artifacts/yacs_1645705974477/work
+yarl==1.18.3
+zipp==3.18.1
